@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Give the I ❤️ U Valentine's Gift Box: three quality Portuguese red wines, delivered free within 2 days for €49.">
+  <title>I ❤️ U Valentine's Gift Box | Wine Portugal</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --black: #090909;
+      --panel: #151313;
+      --red: #c8102e;
+      --gold: #d4af37;
+      --white: #fffaf5;
+      --muted: #d3c9c4;
+      --line: rgba(212, 175, 55, .28);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--black);
+      color: var(--white);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+      padding-bottom: 92px;
+    }
+
+    a { color: inherit; }
+
+    .page {
+      width: min(100%, 430px);
+      margin-inline: auto;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 8%, rgba(200, 16, 46, .18), transparent 34rem),
+        var(--black);
+    }
+
+    .brand-header {
+      display: grid;
+      place-items: center;
+      padding: 12px 20px 10px;
+    }
+
+    .brand-logo {
+      display: block;
+      width: min(170px, 52vw);
+      height: auto;
+    }
+
+    .topbar {
+      padding: 10px 16px;
+      background: var(--red);
+      color: white;
+      text-align: center;
+      font-size: .79rem;
+      font-weight: 750;
+      letter-spacing: .015em;
+    }
+
+    section { padding: 34px 20px; }
+
+    .hero {
+      padding-top: 30px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--gold);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+
+    h1 {
+      margin-bottom: 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.2rem, 11vw, 3.2rem);
+      line-height: 1.02;
+      letter-spacing: -.045em;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.85rem;
+      line-height: 1.1;
+    }
+
+    h3 { margin-bottom: 5px; font-size: 1.04rem; }
+
+    .subhead {
+      margin-bottom: 20px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .product-art {
+      display: block;
+      width: calc(100% - 16px);
+      max-height: 390px;
+      margin: 0 auto 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: linear-gradient(145deg, #211719, #100e0e 70%);
+      object-fit: cover;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .inside-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0 0 16px;
+      border-radius: 10px;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+      margin: 0 auto 4px;
+    }
+
+    .price {
+      color: var(--gold);
+      font-size: 2rem;
+      font-weight: 850;
+      letter-spacing: -.04em;
+    }
+
+    .price-detail {
+      max-width: 290px;
+      color: var(--white);
+      font-size: .9rem;
+      font-weight: 650;
+    }
+
+    .offer-near-cta {
+      margin: 0 auto 12px;
+      color: var(--muted);
+      font-size: .82rem;
+      font-weight: 600;
+    }
+
+    .button {
+      display: flex;
+      min-height: 56px;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 14px 18px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--red);
+      color: white;
+      font-size: 1.08rem;
+      font-weight: 850;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(200, 16, 46, .24);
+      transition: background-color .15s ease, transform .15s ease;
+    }
+
+    .button:hover { background: #e0193b; }
+    .button:active { transform: translateY(1px); }
+    .button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+    .trust-note {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: .84rem;
+    }
+
+    .content-section {
+      border-top: 1px solid var(--line);
+    }
+
+    .section-intro {
+      margin-bottom: 20px;
+      color: var(--muted);
+    }
+
+    .inside-card, .payment-card, .review-card, .step-card {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel);
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .product-art:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 28px rgba(200, 16, 46, .22);
+      }
+
+      .inside-photo:hover { transform: scale(1.015); }
+
+      .inside-card:hover, .payment-card:hover, .review-card:hover, .step-card:hover {
+        transform: translateY(-3px);
+        border-color: rgba(212, 175, 55, .65);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, .24);
+      }
+    }
+
+    .check-list, .benefit-list {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .check-list li, .benefit-list li {
+      position: relative;
+      padding-left: 28px;
+    }
+
+    .check-list li::before, .benefit-list li::before {
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    .check-list li::before { content: "✓"; }
+    .benefit-list li::before { content: "♥"; }
+
+    .steps, .reviews {
+      display: grid;
+      gap: 10px;
+    }
+
+    .step-number {
+      display: inline-grid;
+      width: 30px;
+      height: 30px;
+      place-items: center;
+      margin-bottom: 8px;
+      border-radius: 50%;
+      background: var(--red);
+      color: white;
+      font-weight: 850;
+    }
+
+    .step-card p, .review-card p { margin-bottom: 0; color: var(--muted); }
+
+    .clicks-banner {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 10px;
+      background: rgba(200, 16, 46, .17);
+      color: var(--gold);
+      font-weight: 850;
+      text-align: center;
+    }
+
+    .payment-methods {
+      margin: 0 0 14px;
+      color: var(--white);
+      font-weight: 650;
+    }
+
+    .stripe-line {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: .78rem;
+      font-weight: 700;
+    }
+
+    .sample-label {
+      display: inline-block;
+      margin: 0 0 12px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(212, 175, 55, .12);
+      color: var(--gold);
+      font-size: .74rem;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    .stars {
+      margin-bottom: 5px;
+      color: var(--gold);
+      letter-spacing: .12em;
+    }
+
+    .review-name {
+      display: block;
+      margin-top: 9px;
+      color: var(--white);
+      font-size: .84rem;
+      font-weight: 750;
+    }
+
+    .final-cta {
+      padding: 32px 20px 36px;
+      border-top: 1px solid var(--line);
+      background: linear-gradient(160deg, rgba(200, 16, 46, .2), transparent 85%);
+      text-align: center;
+    }
+
+    .final-cta h2 { font-size: 1.75rem; }
+
+    footer {
+      padding: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .78rem;
+      text-align: center;
+    }
+
+    footer strong { display: block; margin-bottom: 5px; color: var(--white); font-size: .9rem; }
+    footer p { margin: 4px 0; }
+
+    .sticky-cta {
+      position: fixed;
+      z-index: 5;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      padding: 9px 14px calc(9px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--line);
+      background: rgba(9, 9, 9, .96);
+      backdrop-filter: blur(8px);
+    }
+
+    .sticky-cta-inner { width: min(100%, 430px); margin-inline: auto; }
+    .sticky-cta .offer-near-cta { margin-bottom: 6px; text-align: center; font-size: .72rem; }
+    .sticky-cta .button { min-height: 48px; padding-block: 10px; }
+
+    @media (min-width: 600px) {
+      body { padding: 24px 0 30px; }
+      .page { border: 1px solid var(--line); border-radius: 22px; }
+      .sticky-cta { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="brand-header">
+      <img class="brand-logo" src="assets/wine-portugal-logo.png" alt="Wine Portugal" width="720" height="300">
+    </header>
+    <div class="topbar">Wine Portugal · Valentine's Limited Edition · Free Delivery in 2 Days</div>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">A little love, from Portugal</p>
+        <h1 id="hero-title">The Perfect Valentine's Gift</h1>
+        <p class="subhead">Three Bottles. One Message. I Love You.</p>
+
+        <img class="product-art" src="assets/valentine-gift-box.jpg" alt="Wine Portugal I Love You Valentine's gift box with three bottles inside" width="768" height="878" fetchpriority="high">
+
+        <div class="price-row">
+          <span class="price">€49</span>
+          <span class="price-detail">- Includes all taxes and FREE delivery within 2 days</span>
+        </div>
+        <p class="offer-near-cta">One gift box · Three quality Portuguese red wines · €49 total</p>
+        <a class="button" href="#checkout" aria-label="Order now for 49 euros and go to checkout">Order Now - €49</a>
+        <p class="trust-note">Buy direct from the producer.</p>
+      </section>
+
+      <section class="content-section" aria-labelledby="inside-title">
+        <p class="eyebrow">Made for sharing</p>
+        <h2 id="inside-title">What's Inside</h2>
+        <p class="section-intro">A happy Valentine's gift box in a striking red and black design, made to make someone feel loved.</p>
+        <div class="inside-card">
+          <img class="inside-photo" src="assets/valentine-wines.jpg" alt="Three Portuguese red wine bottles labelled I, a heart, and U" width="800" height="533" loading="lazy">
+          <ul class="check-list" style="margin-top:16px">
+            <li>Three quality Portuguese red wines, selected for a memorable toast.</li>
+            <li>Every bottle carries a special “I Love You” label.</li>
+            <li>Arrives together in a ready-to-gift Valentine's box.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="content-section" aria-labelledby="why-title">
+        <p class="eyebrow">Thoughtful, effortless, delicious</p>
+        <h2 id="why-title">Why This Gift</h2>
+        <ul class="benefit-list">
+          <li><strong>Ready to gift</strong> — a complete Valentine's surprise in one box.</li>
+          <li><strong>Premium Portuguese red wines</strong> — three bottles to enjoy together.</li>
+          <li><strong>Romantic by design</strong> — made to say “I Love You.”</li>
+          <li><strong>Buy direct from the producer</strong> — wine with a Portuguese source.</li>
+        </ul>
+      </section>
+
+      <section class="content-section" aria-labelledby="steps-title">
+        <p class="eyebrow">Simple from start to finish</p>
+        <h2 id="steps-title">How It Works - 3 Clicks</h2>
+        <div class="steps">
+          <article class="step-card"><span class="step-number">1</span><h3>Order Now</h3><p>Choose your I ❤️ U gift box.</p></article>
+          <article class="step-card"><span class="step-number">2</span><h3>Checkout via Stripe</h3><p>Review your order and continue to secure checkout.</p></article>
+          <article class="step-card"><span class="step-number">3</span><h3>Pay - Done</h3><p>Complete payment and get ready to gift.</p></article>
+        </div>
+        <div class="clicks-banner">3 Clicks - Purchase Done</div>
+      </section>
+
+      <section class="content-section" id="checkout" aria-labelledby="payment-title">
+        <p class="eyebrow">Quick, secure checkout</p>
+        <h2 id="payment-title">We Accept All Payments Through Stripe</h2>
+        <div class="payment-card">
+          <p class="payment-methods">Cards · iDEAL · PayPal via Stripe · Apple Pay</p>
+          <p class="stripe-line">Secure Payment via Stripe</p>
+          <div class="badges" aria-label="Purchase benefits">
+            <span class="badge">✓ Secure Checkout</span>
+            <span class="badge">✓ Fast Delivery</span>
+            <span class="badge">✓ Gift Ready</span>
+          </div>
+          <p class="trust-note">This is a trial mockup. Checkout is not active yet.</p>
+        </div>
+      </section>
+
+      <section class="content-section" aria-labelledby="reviews-title">
+        <p class="eyebrow">A toast to love</p>
+        <h2 id="reviews-title">Kind Words</h2>
+        <p class="sample-label">Sample reviews for mockup</p>
+        <div class="reviews">
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“A lovely surprise and such a thoughtful way to celebrate together.”</p>
+            <span class="review-name">Sample review</span>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“Beautifully gift-ready, and the wines made our evening extra special.”</p>
+            <span class="review-name">Sample review</span>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“A charming gift with a message that says it all. We loved it.”</p>
+            <span class="review-name">Sample review</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta" aria-labelledby="final-title">
+        <p class="eyebrow">Share the love</p>
+        <h2 id="final-title">Order Your Valentine's Gift Box Now</h2>
+        <div class="price-row">
+          <span class="price">€49</span>
+          <span class="price-detail">- Includes all taxes and FREE delivery within 2 days</span>
+        </div>
+        <p class="offer-near-cta">Three Portuguese red wines · One ready-to-gift box · €49 total</p>
+        <a class="button" href="#checkout" aria-label="Order your Valentine's gift box for 49 euros and go to checkout">Order Now - €49</a>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Wine Portugal</strong>
+      <p>English · Europe</p>
+      <p>Portugal · Spain · Belgium · Netherlands · Germany · Luxembourg</p>
+      <p>Buy direct from the producer.</p>
+    </footer>
+  </div>
+
+  <aside class="sticky-cta" aria-label="Order gift box">
+    <div class="sticky-cta-inner">
+      <p class="offer-near-cta">€49 - Includes all taxes and FREE delivery within 2 days</p>
+      <a class="button" href="#checkout">Order Now - €49</a>
+    </div>
+  </aside>
+</body>
+</html>
