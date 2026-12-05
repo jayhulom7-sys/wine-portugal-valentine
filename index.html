@@ -28,7 +28,7 @@
       color: var(--white);
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.5;
-      padding-bottom: 92px;
+      padding-bottom: 128px;
     }
 
     a { color: inherit; }
@@ -105,6 +105,19 @@
       font-size: 1.05rem;
     }
 
+    .urgency-badge {
+      display: inline-block;
+      max-width: 100%;
+      margin: 0 auto 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--black);
+      font-size: .72rem;
+      font-weight: 850;
+      line-height: 1.35;
+    }
+
     .product-art {
       display: block;
       width: calc(100% - 16px);
@@ -137,7 +150,7 @@
 
     .price {
       color: var(--gold);
-      font-size: 2rem;
+      font-size: 3rem;
       font-weight: 850;
       letter-spacing: -.04em;
     }
@@ -382,6 +395,7 @@
       <section class="hero" aria-labelledby="hero-title">
         <p class="eyebrow">A little love, from Portugal</p>
         <h1 id="hero-title">The Perfect Valentine's Gift</h1>
+        <p class="urgency-badge">Valentine's Limited Edition - Order before Valentine's Day</p>
         <p class="subhead">Three Bottles. One Message. I Love You.</p>
 
         <img class="product-art" src="assets/valentine-gift-box.jpg" alt="Wine Portugal I Love You Valentine's gift box with three bottles inside" width="768" height="878" fetchpriority="high">
@@ -429,6 +443,17 @@
           <article class="step-card"><span class="step-number">3</span><h3>Pay - Done</h3><p>Complete payment and get ready to gift.</p></article>
         </div>
         <div class="clicks-banner">3 Clicks - Purchase Done</div>
+      </section>
+
+      <section class="content-section" aria-labelledby="delivery-title">
+        <p class="eyebrow">No hidden fees</p>
+        <h2 id="delivery-title">Fast Delivery Across Europe</h2>
+        <p class="section-intro">Free delivery within 2 days across Europe. Price €49 includes all taxes. No hidden fees.</p>
+        <ul class="check-list">
+          <li>Free Delivery in 2 Days</li>
+          <li>Taxes Included</li>
+          <li>Secure Payment via Stripe</li>
+        </ul>
       </section>
 
       <section class="content-section" id="checkout" aria-labelledby="payment-title">
@@ -485,14 +510,16 @@
       <strong>Wine Portugal</strong>
       <p>English · Europe</p>
       <p>Portugal · Spain · Belgium · Netherlands · Germany · Luxembourg</p>
+      <p>We deliver to Portugal, Spain, Belgium, Netherlands, Germany, Luxembourg</p>
+      <p>This landing page is in English for now. More languages and instructions to follow.</p>
       <p>Buy direct from the producer.</p>
     </footer>
   </div>
 
   <aside class="sticky-cta" aria-label="Order gift box">
     <div class="sticky-cta-inner">
-      <p class="offer-near-cta">€49 - Includes all taxes and FREE delivery within 2 days</p>
-      <a class="button" href="#checkout">Order Now - €49</a>
+      <p class="offer-near-cta">Order Now - €49 - Free Delivery in 2 Days</p>
+      <a class="button" href="#checkout">Order Now</a>
     </div>
   </aside>
 </body>
