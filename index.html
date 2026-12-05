@@ -120,16 +120,28 @@
       line-height: 1.35;
     }
 
+    .product-showcase {
+      position: relative;
+      width: calc(100% - 8px);
+      margin: 0 auto 20px;
+      padding: 6px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, .4);
+      border-radius: 22px;
+      background:
+        radial-gradient(ellipse at 50% 12%, rgba(200, 16, 46, .22), transparent 58%),
+        linear-gradient(145deg, #241a19, #100e0e 72%);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .08);
+    }
+
     .product-art {
       display: block;
-      width: calc(100% - 16px);
-      max-height: 390px;
-      margin: 0 auto 18px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: linear-gradient(145deg, #211719, #100e0e 70%);
-      object-fit: cover;
-      transition: transform .25s ease, box-shadow .25s ease;
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+      background: #211719;
+      object-fit: contain;
+      transition: transform .25s ease;
     }
 
     .inside-photo {
@@ -214,10 +226,8 @@
     }
 
     @media (hover: hover) and (pointer: fine) {
-      .product-art:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 12px 28px rgba(200, 16, 46, .22);
-      }
+      .product-showcase:hover { border-color: rgba(212, 175, 55, .7); }
+      .product-art:hover { transform: scale(1.01); }
 
       .inside-photo:hover { transform: scale(1.015); }
 
@@ -411,7 +421,9 @@
         <p class="urgency-badge">Valentine's Limited Edition - Order before Valentine's Day</p>
         <p class="subhead">Three Bottles. One Message. I Love You.</p>
 
-        <img class="product-art" src="assets/valentine-gift-box.jpg" alt="Wine Portugal I Love You Valentine's gift box with three bottles inside" width="768" height="878" fetchpriority="high">
+        <div class="product-showcase">
+          <img class="product-art" src="assets/valentine-gift-box.jpg" alt="Wine Portugal I Love You Valentine's gift box with three bottles inside" width="768" height="878" fetchpriority="high">
+        </div>
 
         <div class="price-row">
           <span class="price">€49</span>
